@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine Algorithm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Intro Screen -->
+        <div id="introScreen" class="screen active">
+            <div class="content">
+                <h1>💕 Valentine Algorithm 💕</h1>
+                <p class="subtitle">A Love Equation in Progress</p>
+                <div class="code-block">
+                    <code>
+                        if (valentines_day && you_are_free) {<br>
+                        &nbsp;&nbsp;be_my_valentine = true;<br>
+                        }
+                    </code>
+                </div>
+                <p class="intro-text">Hey, so... I compiled some code just for you.</p>
+                <button class="btn btn-primary" onclick="startAlgorithm()">Execute Program</button>
+            </div>
+        </div>
+
+        <!-- Main Game Screen -->
+        <div id="gameScreen" class="screen">
+            <div class="content">
+                <div class="message-box">
+                    <p id="mainMessage"></p>
+                </div>
+                
+                <div class="interactive-area">
+                    <div id="buttonsContainer" class="buttons-container"></div>
+                    <div id="swipeArea" class="swipe-area"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="resultScreen" class="screen">
+            <div class="content result-content">
+                <h2 id="resultTitle"></h2>
+                <p id="resultMessage"></p>
+                <div id="loveEmojis" class="love-emojis"></div>
+                <button class="btn btn-primary" onclick="restart()">Run Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
